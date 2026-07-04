@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment files
+.env
+*.env
+
+# Large model artifacts and downloads
+*.zip
+*.pt
+*.bin
+*.safetensors
+*.h5
+*.ckpt
+*.pkl
+*.joblib
+
+# Local outputs
+outputs/
+results/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
